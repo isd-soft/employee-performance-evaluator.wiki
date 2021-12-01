@@ -1,6 +1,6 @@
 <table>
    <tr>
-      <th>Issue&nbsp;</th><th>Functional requirement</th><th>Test case</th>
+      <th>&nbsp;Issue&nbsp;</th><th>Functional requirement</th><th>Test case</th>
    </tr>
    <tr>
       <td><a href="https://trello.com/c/mkfrRYls/60-fr-1-register">FR-1</a></td><td>A person should be able to register on the platform, so that the person could use the system.</td><td></td>
