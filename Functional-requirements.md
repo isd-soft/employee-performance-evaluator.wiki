@@ -3,7 +3,7 @@
       <th>Issue&nbsp;</th><th>Functional requirement</th><th>Test case</th>
    </tr>
    <tr>
-      <td>FR-1</td><td>A person should be able to register on the platform, so that the person could use the system.</td><td></td>
+      <td>[FR-1](https://trello.com/c/mkfrRYls/60-fr-1-register)</td><td>A person should be able to register on the platform, so that the person could use the system.</td><td></td>
    </tr>
    <tr>
       <td>FR-2</td><td>As a person, login by providing email and password.</td><td></td>
