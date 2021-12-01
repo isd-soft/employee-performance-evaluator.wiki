@@ -2,7 +2,7 @@
 * Introduction
 * Why Employment Performance Evaluator
 * [Functional requirements](https://github.com/isd-soft/employee-performance-evaluator/wiki/Functional-requirements)
-* [Non-Function Requirements](https://github.com/isd-soft/employee-performance-evaluator/wiki/Non-Functional-Requirement)
+* [Non-Functional Requirements](https://github.com/isd-soft/employee-performance-evaluator/wiki/Non-Functional-Requirement)
 ## Introduction: 
 Employment Performance Evaluator is an application which will help companies to evaluate their employees, the application will automate the process of evaluating and will minimize the risk of committing a mistake by a employee in the process of creating assessment template, starting assessment, evaluating or living feedback. Each employee will have the possibility to register on the platform by providing necessary data. Every registered employee will automatically belong to 'User' group. The employees will be managed initially by system administrator, which has the possibility to change the group user belongs to, and administrators. All the implemented features on the platform are displayed in Functional and Non-Functional Requirements.
 ##  Why Employment Performance Evaluator
