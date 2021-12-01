@@ -73,11 +73,11 @@
       <td>/assessments/{id}</td><td>PUT</td><td>private</td><td>Body:{id, evaluatedUserFullName, evaluatorFullName, title, description, jobTitle, overalScore, status, isTemplate, cancellationReason, startDate, endDate, userId, startedById, evaluationGroups, personalGoals, departmentGoals, feedbacks}</td><td>200</td><td>Assessment dto</td> 
    </tr>
    <tr>
-      <td>users/{userId}/assessments/{assessmentId}/feedbacks</td><td>POST</td><td>private</td><td>Body:{id, authorId, authorFullName, context, assessmentId}</td><td>200</td><td>Feedback dto</td> 
+      <td>users/{userId}/assessments/<br>{assessmentId}/feedbacks</td><td>POST</td><td>private</td><td>Body:{id, authorId, authorFullName, context, assessmentId}</td><td>200</td><td>Feedback dto</td> 
    </tr>
 
    <tr>
-      <td>users/{userId}/assessments/{assessmentId}/feedbacks</td><td>PUT</td><td>private</td><td>Body:{id, evaluatedUserFullName, evaluatorFullName, title, description, jobTitle, overalScore, status, isTemplate, cancellationReason, startDate, endDate, userId, startedById, evaluationGroups, personalGoals, departmentGoals, feedbacks}</td><td>200</td><td>Assessment dto</td> 
+      <td>users/{userId}/assessments/<br>{assessmentId}/feedbacks</td><td>PUT</td><td>private</td><td>Body:{id, evaluatedUserFullName, evaluatorFullName, title, description, jobTitle, overalScore, status, isTemplate, cancellationReason, startDate, endDate, userId, startedById, evaluationGroups, personalGoals, departmentGoals, feedbacks}</td><td>200</td><td>Assessment dto</td> 
    </tr>
    <tr>
       <td>assessments/{id}</td><td>DELETE</td><td>private</td><td></td><td>200</td><td>Assessment dto</td> 
