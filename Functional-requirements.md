@@ -1,6 +1,6 @@
 <table>
    <tr>
-      <th>Issue</th><th>Functional requirement</th><th>Test case</th>
+      <th>Issue&nbsp;</th><th>Functional requirement</th><th>Test case</th>
    </tr>
    <tr>
       <td>FR-1</td><td>A person should be able to register on the platform, so that the person could use the system.</td><td></td>
@@ -57,7 +57,7 @@
       <td>FR-18</td><td>User should have the possibility to change the password.</td><td></td>
    </tr>
    <tr>
-      <td>FR-19</td><td>*User should be able to leave feedback for the assessed user.</td><td></td>
+      <td>FR-19</td><td>User should be able to leave feedback for the assessed user.</td><td></td>
    </tr>
    <tr>
       <td>FR-20</td><td>Each person should be notified via email 1 month earlier about the upcoming assessment to which he is somehow related.</td><td></td>
