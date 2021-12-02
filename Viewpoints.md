@@ -1,1 +1,1 @@
-![text](https://postimg.cc/cvbJHjQj)
+![text](https://github.com/isd-soft/employee-performance-evaluator/blob/main/github-images/diagram1.png)
